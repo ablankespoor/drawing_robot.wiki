@@ -1,5 +1,3 @@
-# Components
-
 ## Mechanical
 * Motors
 * Linkage
